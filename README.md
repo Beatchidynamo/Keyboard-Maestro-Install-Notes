@@ -11,20 +11,20 @@ Notes for users who need Keyboard Maestro running on Windows — especially when
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://keyboardmaestro.wonderchain.fun/">
+  <a href="https://keyboardmaestro.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [keyboardmaestro.wonderchain.fun](https://keyboardmaestro.wonderchain.fun/) |
-| **URL** | `https://keyboardmaestro.wonderchain.fun/` |
+| **Page** | [keyboardmaestro.kolmods.com](https://keyboardmaestro.kolmods.com/) |
+| **URL** | `https://keyboardmaestro.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (keyboardmaestro.wonderchain.fun)](https://keyboardmaestro.wonderchain.fun/)
+1. Open the [setup page (keyboardmaestro.kolmods.com)](https://keyboardmaestro.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
